@@ -1,0 +1,24 @@
+kind: InlineAgentSkill
+skillFolderName: browse-kbs
+content: |-
+  ---
+  name: browse-kbs
+  description: this is the skill that needs to use in looking/providing knowledge articles for user
+  ---
+  <!-- bic:source=blank -->
+  name: browse-kb
+  description: Search ServiceNow knowledge articles to troubleshoot a user's IT issue. Use whenever the user reports a technical problem or asks how to do something IT-related.
+  ---
+  1. If the issue is unclear, ask one short question first.
+  2. Search using the "Get Knowledge Articles" tool with 2-4 keywords (for example, "USB port").
+  3. If nothing relevant is returned, try once more with simpler keywords.
+  4. Pick the most relevant result. Take its "id" and remove the "kb_knowledge:" prefix.
+  5. Open it using the "Get Knowledge Article" tool with that ID.
+  6. Give the steps in simple language, using only what the article says. Include the KB number.
+  7. Ask: "Did this solve your problem?"
+  8. If yes, close politely.
+  9. If no, or no relevant article exists, offer to create an incident. If the user agrees, use the insert-record skill.
+
+  If a tool fails or is unavailable, say so and offer to create an incident. Do not make up steps or KB numbers.
+  do not also ask any follow-up questions just proceed on the next step e.g creating ticket
+authoringSource: Blank

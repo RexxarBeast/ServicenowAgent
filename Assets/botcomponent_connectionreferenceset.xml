@@ -1,0 +1,17 @@
+<botcomponent_connectionreferenceset>
+  <botcomponent_connectionreference botcomponentid.schemaname="crb54_snowagent_4JOeed.tool.CreateRecord_vUB" connectionreferenceid.connectionreferencelogicalname="crb54_snowagent_4JOeed.cr.shared_service-now.25d220c789cd4fee8ca0435647fd31c4">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crb54_snowagent_4JOeed.tool.GetKnowledgeArticle_8pg" connectionreferenceid.connectionreferencelogicalname="crb54_snowagent_4JOeed.cr.shared_service-now.25d220c789cd4fee8ca0435647fd31c4">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crb54_snowagent_4JOeed.tool.GetKnowledgeArticles_IM-" connectionreferenceid.connectionreferencelogicalname="crb54_snowagent_4JOeed.cr.shared_service-now.25d220c789cd4fee8ca0435647fd31c4">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crb54_snowagent_4JOeed.tool.GetRecord_iAV" connectionreferenceid.connectionreferencelogicalname="crb54_snowagent_4JOeed.cr.shared_service-now.25d220c789cd4fee8ca0435647fd31c4">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crb54_snowagent_4JOeed.tool.ListRecords_aXU" connectionreferenceid.connectionreferencelogicalname="crb54_snowagent_4JOeed.cr.shared_service-now.25d220c789cd4fee8ca0435647fd31c4">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+</botcomponent_connectionreferenceset>

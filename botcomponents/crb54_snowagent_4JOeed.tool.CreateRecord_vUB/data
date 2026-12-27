@@ -1,0 +1,5 @@
+kind: ConnectorTool
+authMode: Maker
+connectionReference: crb54_snowagent_4JOeed.cr.shared_service-now.25d220c789cd4fee8ca0435647fd31c4
+connectorId: /providers/Microsoft.PowerApps/apis/shared_service-now
+operationId: CreateRecord

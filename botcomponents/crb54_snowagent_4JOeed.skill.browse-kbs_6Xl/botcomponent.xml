@@ -1,0 +1,11 @@
+<botcomponent schemaname="crb54_snowagent_4JOeed.skill.browse-kbs_6Xl">
+  <componenttype>9</componenttype>
+  <description>this is the skill that needs to use in looking/providing knowledge articles for user</description>
+  <iscustomizable>0</iscustomizable>
+  <name>browse-kbs</name>
+  <parentbotid>
+    <schemaname>crb54_snowagent_4JOeed</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

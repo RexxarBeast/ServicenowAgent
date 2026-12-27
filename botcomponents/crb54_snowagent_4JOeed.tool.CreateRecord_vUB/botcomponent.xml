@@ -1,0 +1,11 @@
+<botcomponent schemaname="crb54_snowagent_4JOeed.tool.CreateRecord_vUB">
+  <componenttype>9</componenttype>
+  <description>Creates a record in a ServiceNow table, for example incident or change_request.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Create Record</name>
+  <parentbotid>
+    <schemaname>crb54_snowagent_4JOeed</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

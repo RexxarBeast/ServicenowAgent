@@ -1,0 +1,11 @@
+<botcomponent schemaname="crb54_snowagent_4JOeed.skill.pull-record_8Ct">
+  <componenttype>9</componenttype>
+  <description>description: Looks up the status of a ServiceNow incident by its number. Use when the user asks for a status or update on a ticket, or sends only an incident number (e.g. INC0010003).</description>
+  <iscustomizable>0</iscustomizable>
+  <name>pull-record</name>
+  <parentbotid>
+    <schemaname>crb54_snowagent_4JOeed</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

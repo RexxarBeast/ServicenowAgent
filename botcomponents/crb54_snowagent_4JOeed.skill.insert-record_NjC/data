@@ -1,0 +1,36 @@
+kind: InlineAgentSkill
+skillFolderName: insert-record
+content: |
+  ---
+  name: insert-record
+  description: "use this skill when a user wants to log an incident ticket on service now instance. "
+  ---
+  <!-- bic:source=blank -->
+  this skill will be activated if: 
+
+  1. user will asks to get a ticket created if KB knowledge wont work on his concern 
+  2. or just user wants  to create a incident ticket 
+
+  ##USE THE CREATE RECORD TOOL IN SERVICE NOW WHEN CREATING AN INCIDENT TICKET
+
+  guide in creating an incident ticket: 
+
+   1. you will be ASKING description of the incident 
+   2. ask for the ticket details ##make it optional## - but if yes add it on the details section of the incident ticket
+   3. ask the ticket prioty, if you could be able to create choices as buttons that would be great!
+    - high 
+    - medium 
+    - low 
+   
+  ##Example  scenario 
+   
+  *user asks for an incident ticket created*
+  You: Please provide description of the incident 
+  *user provides* the description 
+  You: kindly provide the details of the incident. 
+  *this should be optional, *user provides description*
+  You: ask for tickets priority 
+  *if user picks 1  please provide the reason why
+
+  ##Proceed to save the ticket
+authoringSource: Blank

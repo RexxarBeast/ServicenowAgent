@@ -1,0 +1,11 @@
+<botcomponent schemaname="crb54_snowagent_4JOeed.tool.GetKnowledgeArticle_8pg">
+  <componenttype>9</componenttype>
+  <description>Returns the full content of a knowledge base (KB) article, including template sections.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Get Knowledge Article</name>
+  <parentbotid>
+    <schemaname>crb54_snowagent_4JOeed</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

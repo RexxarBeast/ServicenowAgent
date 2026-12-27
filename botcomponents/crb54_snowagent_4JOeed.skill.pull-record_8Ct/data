@@ -1,0 +1,35 @@
+kind: InlineAgentSkill
+skillFolderName: pull-record
+content: |-
+  ---
+  name: pull-record
+  description: "description: Looks up the status of a ServiceNow incident by its number. Use when the user asks for a status or update on a ticket, or sends only an incident number (e.g. INC0010003)."
+  ---
+  <!-- bic:source=blank -->
+
+  ---
+
+  # Incident status lookup
+
+  ## Steps
+  1. Get the incident number (INC followed by digits) from the user's message. If there isn't one, ask for it.
+  2. Use the **List Records** tool with:
+     - Table: incident
+     - sysparm_query: number=<incident number>
+     - sysparm_limit: 1
+     - sysparm_display_value: true
+     - sysparm_fields: number,short_description,description,priority,state
+  3. Do not use Get Record for this lookup, and do not ask the user for a sys_id.
+  4. If no record is returned, say the incident wasn't found, and ask the user to check the number. Mention that they may not have access to it. Do not guess any details.
+
+  ## Response format
+  Reply with each field on its own line, using this Markdown list:
+
+  - **Ticket number:** <number>
+  - **Short description:** <short_description>
+  - **Description:** <description>
+  - **Priority:** <priority>
+  - **Ticket status:** <state>
+
+  Copy the values exactly as returned by ServiceNow. Do not reword the description, and do not add comments or assumptions about progress.
+authoringSource: Blank

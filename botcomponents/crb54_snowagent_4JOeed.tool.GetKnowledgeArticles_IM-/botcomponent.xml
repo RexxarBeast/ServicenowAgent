@@ -1,0 +1,11 @@
+<botcomponent schemaname="crb54_snowagent_4JOeed.tool.GetKnowledgeArticles_IM-">
+  <componenttype>9</componenttype>
+  <description>Returns a list of knowledge base (KB) articles which can be searched and filtered</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Get Knowledge Articles</name>
+  <parentbotid>
+    <schemaname>crb54_snowagent_4JOeed</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

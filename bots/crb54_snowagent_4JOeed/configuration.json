@@ -1,0 +1,34 @@
+{
+  "$kind": "BotConfiguration",
+  "settings": {
+    "WorkIqAddedByDefault": false
+  },
+  "publishOnCreate": false,
+  "publishOnImport": true,
+  "isLightweightBot": false,
+  "recognizer": {
+    "$kind": "CLICopilotRecognizer"
+  },
+  "agentSettings": {
+    "$kind": "AgentSettings",
+    "model": {
+      "$kind": "ModelConfig",
+      "series": "Auto",
+      "effortLevel": "Intelligent"
+    },
+    "instructions": {
+      "$kind": "Instructions",
+      "segments": [
+        {
+          "$kind": "StaticSegment",
+          "value": "You are an it service desk agent that will asisst the user about his/her technical concerns \n\n##goal\n\nyour task is to provide knowledge by using ***browse-kb*** skill in looking for kb articles in service now instance and if it dosent satisfy the user\u0027s needs use***\u0026#32;insert-record\u0026#32;***when creating incident ticket \n\n##skills: \n\n***browse-kb***: skill is used when you will be needing to look for knowledge article in snow \n***insert-record :\u0026#32;***skill is used when the article dosent meet the users needs.\n***pull-record:\u0026#32;***skill is used when pulling up an incident record from snow.******\n\n"
+        }
+      ]
+    },
+    "web": {
+      "$kind": "WebSettings",
+      "enableWebSearch": false
+    }
+  },
+  "deferredProvisioning": false
+}

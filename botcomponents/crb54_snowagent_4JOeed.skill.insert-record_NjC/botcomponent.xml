@@ -1,0 +1,11 @@
+<botcomponent schemaname="crb54_snowagent_4JOeed.skill.insert-record_NjC">
+  <componenttype>9</componenttype>
+  <description>use this skill when a user wants to log an incident ticket on service now instance. </description>
+  <iscustomizable>0</iscustomizable>
+  <name>insert-record</name>
+  <parentbotid>
+    <schemaname>crb54_snowagent_4JOeed</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>
